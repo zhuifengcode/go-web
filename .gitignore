@@ -1,0 +1,30 @@
+# Go
+/bin/
+/tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Air
+.air.toml.tmp
+
+# Env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# UI
+ui/node_modules/
+ui/dist/
+ui/.env
+ui/.env.*
+
+# macOS
+.DS_Store

@@ -1,0 +1,10 @@
+root = "."
+
+[build]
+  cmd = "go build -o ./tmp/app ./cmd/server"
+  bin = "./tmp/app"
+  include_ext = ["go"]
+  exclude_dir = ["ui", "tmp", "vendor", ".git"]
+
+[log]
+  time = true
